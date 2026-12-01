@@ -4,6 +4,7 @@
 ---
 ## A bit about my work:
 
+* Started coding around March of 2026.
 * I'm an aspiring **Back-End Developer** currently learning Python after starting with Godot, which made me discover a passion for problem solving and building applications
 * At the moment I'm deepening my fundamentals in programming, completely self-taught and grinding it day after day; but looking forward to going to college.
 * Working right now on Django and databases, but I also like building games in Godot!
